@@ -53,7 +53,7 @@ export default function Weather() {
               <div style={{ fontFamily:"'Syne',sans-serif", fontWeight:800, fontSize:"36px", lineHeight:1.1, background:"linear-gradient(135deg,#60a5fa,#a78bfa)", WebkitBackgroundClip:"text", WebkitTextFillColor:"transparent" }}>{Math.round(data.main.temp)}°C</div>
               <div style={{ fontSize:"12px", opacity:0.6, textTransform:"capitalize" }}>{data.weather[0].description} · Feels {Math.round(data.main.feels_like)}°C</div>
             </div>
-          </div>
+          </div> 
 
           {/* Stats grid */}
           <div style={{ display:"grid", gridTemplateColumns:"1fr 1fr", gap:"8px" }}>
