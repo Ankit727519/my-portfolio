@@ -1,0 +1,995 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ankit Kushwaha | Portfolio</title>
+
+    <!-- Google Fonts: Poppins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo">Ankit<span>.</span></a>
+
+            <div class="nav-actions">
+                <!-- Dark / Light Mode Toggle Button -->
+                <button id="themeToggle" class="theme-toggle" aria-label="Toggle dark and day light mode" title="Toggle Theme">
+                    <i class="fa-solid fa-moon" id="themeIcon"></i>
+                </button>
+
+                <!-- Mobile Hamburger Button -->
+                <button class="menu-btn" id="menuBtn" aria-label="Toggle navigation menu">
+                    <i class="fa-solid fa-bars" id="menuIcon"></i>
+                </button>
+            </div>
+
+            <!-- Nav Links -->
+            <nav class="nav-links" id="navLinks">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#education">Education</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ================= HOME / HERO ================= -->
+    <section id="home" class="home-section">
+        <div class="home-container">
+            <div class="home-content">
+                <span class="greeting-badge">👋 Welcome to my portfolio</span>
+                <h1 class="hero-title">
+                    Hi, I'm <span class="highlight">Ankit Kushwaha</span>
+                </h1>
+                <h2 class="hero-subtitle">
+                    Computer Science Student & Developer
+                </h2>
+                <p class="home-description">
+                    Passionate Computer Science student focused on Web Development, JavaScript, and Machine Learning. I love designing responsive, user-friendly digital experiences and exploring data-driven algorithms.
+                </p>
+
+                <div class="home-buttons">
+                    <a href="#projects" class="btn primary-btn">
+                        <i class="fa-solid fa-briefcase"></i> View My Projects
+                    </a>
+                    <a href="#contact" class="btn secondary-btn">
+                        <i class="fa-solid fa-envelope"></i> Contact Me
+                    </a>
+                </div>
+
+                <div class="social-links">
+                    
+                    </a>
+                    <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="social-icon" title="GitHub">
+                        <i class="fa-brands fa-github"></i>
+                    </a>
+                    <a href="https://www.linkedin.com/feed/" target="_blank" rel="noopener noreferrer" class="social-icon" title="LinkedIn">
+                        <i class="fa-brands fa-linkedin-in"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Wall-Hanging Event Lanyard Badge (Tech Conclave 2K26) -->
+            <div class="profile-container">
+                <div class="badge-wall-wrapper" id="badgeWallWrapper" title="Hover over badge to inspect photo properly">
+                    <!-- Wall Hole / Nail Anchor on the Wall -->
+                    <div class="wall-anchor">
+                        <div class="wall-hole-shadow"></div>
+                        <div class="wall-hole"></div>
+                        <div class="anchor-pin"></div>
+                    </div>
+
+                    <!-- Navy Fabric Lanyard Ribbon & Metal Hook -->
+                    <div class="lanyard-rig">
+                        <div class="lanyard-strap"></div>
+                        <div class="lanyard-crimp"></div>
+                        <div class="lanyard-ring"></div>
+                        <div class="lanyard-clip">
+                            <div class="clip-wire"></div>
+                        </div>
+                    </div>
+
+                    <!-- Hanging Transparent Plastic Badge Sleeve -->
+                    <div class="hanging-badge-holder" id="hangingBadgeHolder">
+                        <!-- Top Punched Slot for Lanyard Clip -->
+                        <div class="badge-slot-punch"></div>
+
+                        <!-- Clear Vinyl Sleeve with Welded Dotted Edges -->
+                        <div class="badge-sleeve">
+                            <!-- Subtle Plastic Protective Sheen / Glare -->
+                            <div class="sleeve-glare"></div>
+
+                            <!-- Real Event Pass Card Inside -->
+
+                                <!-- Ankit's Photo in Card Viewport -->
+                                <div class="id-photo-container">
+                                    <img src="AKphoto.jpeg" alt="Ankit Kushwaha" class="id-photo" id="idPhoto">
+                                    <div class="photo-inspect-chip">
+                                        <i class="fa-solid fa-expand"></i> In Focus
+                                    </div>
+                                </div>
+
+                                <!-- Attendee Credentials -->
+                                <div class="id-card-details">
+                                    <div class="id-name-row">
+                                        <span class="id-label">ATTENDEE NAME</span>
+                                        <span class="id-name">Ankit Kushwaha</span>
+                                    </div>
+
+                                   
+                                </div>
+
+                                <!-- Card Footer: Barcode & Club Website -->
+                                <div class="id-card-footer">
+                                 <div class="id-barcode" aria-hidden="true">
+
+                                        <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+                                    </div>
+                                    <div class="id-site">www.ankitkushwaha@.com</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= ABOUT ME ================= -->
+    <section id="about" class="section about-section">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-tag">Introduction</span>
+                <h2 class="section-title">About Me</h2>
+                <div class="title-underline"></div>
+            </div>
+
+            <div class="about-summary">
+                <p>
+                    I am a motivated Computer Science & Engineering undergraduate with a strong foundation in software development, web technologies, and machine learning. Originally from Chandauli & Varanasi, I am currently studying at United College of Engineering and Research (affiliated with Dr. A.P.J. Abdul Kalam Technical University). I am passionate about turning complex problems into intuitive, user-friendly digital applications.
+                </p>
+            </div>
+
+            <div class="about-grid">
+                <div class="about-card">
+                    <div class="about-icon"><i class="fa-solid fa-laptop-code"></i></div>
+                    <h3>Full-Stack Interests</h3>
+                    <p>Building responsive, accessible web interfaces and learning modern frontend and backend architectures.</p>
+                </div>
+
+                <div class="about-card">
+                    <div class="about-icon"><i class="fa-solid fa-brain"></i></div>
+                    <h3>Machine Learning</h3>
+                    <p>Exploring predictive algorithms, dataset modeling with Python, Pandas, and Scikit-learn.</p>
+                </div>
+
+                <div class="about-card">
+                    <div class="about-icon"><i class="fa-solid fa-lightbulb"></i></div>
+                    <h3>Problem Solving</h3>
+                    <p>Continuous learner focusing on Data Structures, Algorithms in Java, and engineering practical software.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= EDUCATION ================= -->
+    <section id="education" class="section education-section">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-tag">Academic Background</span>
+                <h2 class="section-title">My Education</h2>
+                <div class="title-underline"></div>
+            </div>
+
+            <div class="education-timeline">
+                <!-- Milestone 1: B.Tech -->
+                <div class="education-card active-card">
+                    <div class="edu-top-row">
+                        <span class="edu-badge pursuing"><i class="fa-solid fa-spinner fa-spin-pulse"></i> Currently Pursuing</span>
+                        <span class="edu-year"><i class="fa-regular fa-calendar-days"></i> Present</span>
+                    </div>
+                    <div class="edu-header">
+                        <div class="edu-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+                        <div class="edu-title-group">
+                            <h3 class="degree-title">Bachelor of Technology (B.Tech)</h3>
+                            <h4 class="institute-name">United College of Engineering and Research (UCER)</h4>
+                            <p class="university-affil">
+                                <i class="fa-solid fa-building-columns"></i> Affiliated to Dr. A.P.J. Abdul Kalam Technical University (AKTU)
+                            </p>
+                        </div>
+                    </div>
+                    <p class="edu-desc">
+                        Pursuing degree in Computer Science and Engineering. Focusing on core computer science fundamentals, Object-Oriented Programming (Java), Data Structures & Algorithms, Web Development, and Machine Learning.
+                    </p>
+                </div>
+
+                <!-- Milestone 2: 12th -->
+                <div class="education-card">
+                    <div class="edu-top-row">
+                        <span class="edu-badge completed"><i class="fa-solid fa-circle-check"></i> Intermediate (12th)</span>
+                        <span class="edu-location"><i class="fa-solid fa-location-dot"></i> Shivpur, Varanasi</span>
+                    </div>
+                    <div class="edu-header">
+                        <div class="edu-icon school-icon"><i class="fa-solid fa-school"></i></div>
+                        <div class="edu-title-group">
+                            <h3 class="degree-title">Senior Secondary School (Class XII)</h3>
+                            <h4 class="institute-name">Sant Atulanand Residential Academy</h4>
+                            <p class="university-affil">
+                                <i class="fa-solid fa-map-pin"></i> Shivpur, Varanasi, Uttar Pradesh
+                            </p>
+                        </div>
+                    </div>
+                    <p class="edu-desc">
+                        Completed 12th grade education with Science stream (Physics, Chemistry, Mathematics), establishing strong analytical and problem-solving skills.
+                    </p>
+                </div>
+
+                <!-- Milestone 3: 10th -->
+                <div class="education-card">
+                    <div class="edu-top-row">
+                        <span class="edu-badge completed"><i class="fa-solid fa-circle-check"></i> High School (10th)</span>
+                        <span class="edu-location"><i class="fa-solid fa-location-dot"></i> Chandauli</span>
+                    </div>
+                    <div class="edu-header">
+                        <div class="edu-icon school-icon"><i class="fa-solid fa-book-open"></i></div>
+                        <div class="edu-title-group">
+                            <h3 class="degree-title">Secondary School (Class X)</h3>
+                            <h4 class="institute-name">Rahul International Public School</h4>
+                            <p class="university-affil">
+                                <i class="fa-solid fa-map-pin"></i> Chandauli, Uttar Pradesh
+                            </p>
+                        </div>
+                    </div>
+                    <p class="edu-desc">
+                        Completed secondary schooling with foundational coursework in Mathematics, Science, and Social Studies, developing an early enthusiasm for technology and computer applications.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= SKILLS ================= -->
+    <section id="skills" class="section skills-section">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-tag">Expertise</span>
+                <h2 class="section-title">My Skills</h2>
+                <div class="title-underline"></div>
+            </div>
+
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <div class="skill-icon html-icon"><i class="fa-brands fa-html5"></i></div>
+                    <h3>HTML5</h3>
+                    <p>Semantic web structure, SEO, accessibility</p>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-icon css-icon"><i class="fa-brands fa-css3-alt"></i></div>
+                    <h3>CSS3</h3>
+                    <p>Responsive design, Flexbox, Grid, Animations</p>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-icon js-icon"><i class="fa-brands fa-js"></i></div>
+                    <h3>JavaScript</h3>
+                    <p>ES6+, DOM manipulation, Async/Await, APIs</p>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-icon java-icon"><i class="fa-brands fa-java"></i></div>
+                    <h3>Java</h3>
+                    <p>Object-Oriented Programming, Core Algorithms</p>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-icon ml-icon"><i class="fa-solid fa-robot"></i></div>
+                    <h3>Machine Learning</h3>
+                    <p>Python, Pandas, Scikit-learn, Model evaluation</p>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-icon git-icon"><i class="fa-brands fa-git-alt"></i></div>
+                    <h3>Git & GitHub</h3>
+                    <p>Version control, repositories, collaboration</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= PROJECTS ================= -->
+    <section id="projects" class="section">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-tag">Portfolio</span>
+                <h2 class="section-title">Featured Projects</h2>
+                <div class="title-underline"></div>
+            </div>
+
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card">
+                    <div class="project-header">
+                        <div class="project-badge"><i class="fa-solid fa-cloud-sun"></i> Web Application</div>
+                    </div>
+                    <h3 class="project-title">Weather App</h3>
+                    <p class="project-description">
+                        A real-time weather forecasting application built with React, Vite, and Open-Meteo API. Displays current temperature, wind speed, relative humidity, and dynamic 5-day forecasts with weather code condition icons.
+                    </p>
+                    <div class="project-tech">
+                        <span>React</span>
+                        <span>TypeScript</span>
+                        <span>Vite</span>
+                        <span>Tailwind CSS</span>
+                        <span>REST API</span>
+                    </div>
+                    <div class="project-footer project-actions">
+                        <button class="project-btn-cta weather-btn-cta" id="openWeatherModal">
+                            <i class="fa-solid fa-cloud-sun"></i> Try Weather Demo
+                        </button>
+                        <a href="https://github.com/Ankit727519/Weather-app" target="_blank" rel="noopener noreferrer" class="project-link">
+                            <i class="fa-brands fa-github"></i> GitHub Code <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card">
+                    <div class="project-header">
+                        <div class="project-badge"><i class="fa-solid fa-chart-line"></i> Machine Learning</div>
+                    </div>
+                    <h3 class="project-title">House Price Prediction</h3>
+                    <p class="project-description">
+                        A full-fledged machine learning application built using Python, Scikit-learn, and Streamlit. Estimates property market values based on area (sqft), bedrooms, bathrooms, and parking spaces with statistical metrics (R² score & MAE).
+                    </p>
+                    <div class="project-tech">
+                        <span>Python</span>
+                        <span>Scikit-learn</span>
+                        <span>Streamlit</span>
+                        <span>Pandas</span>
+                        <span>Linear Regression</span>
+                    </div>
+                    <div class="project-footer project-actions">
+                        <button class="project-btn-cta" id="openHouseModal">
+                            <i class="fa-solid fa-calculator"></i> Try Live Predictor
+                        </button>
+                        <a href="http://localhost:8501" target="_blank" rel="noopener noreferrer" class="project-link" title="Open local Streamlit server">
+                            Streamlit App <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Project 3: Loan Approval Prediction -->
+                <div class="project-card">
+                    <div class="project-header">
+                        <div class="project-badge"><i class="fa-solid fa-landmark"></i> AI & FinTech</div>
+                    </div>
+                    <h3 class="project-title">Loan Approval Prediction System</h3>
+                    <p class="project-description">
+                        An end-to-end classification system benchmarking 6 ML algorithms (SVM, Random Forest, Logistic Regression). Analyzes applicant income, debt ratio, and credit history with an 81.5% test accuracy and interactive decision dashboard.
+                    </p>
+                    <div class="project-tech">
+                        <span>Python</span>
+                        <span>Scikit-learn</span>
+                        <span>SVM & Random Forest</span>
+                        <span>Streamlit</span>
+                        <span>Feature Engineering</span>
+                    </div>
+                    <div class="project-footer project-actions">
+                        <button class="project-btn-cta" id="openLoanModal">
+                            <i class="fa-solid fa-stamp"></i> Try Loan Simulator
+                        </button>
+                        <a href="http://localhost:8502" target="_blank" rel="noopener noreferrer" class="project-link" title="Open local Streamlit server on port 8502">
+                            Streamlit App <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Project 4: Guess My Number Game (Java Mini Project) -->
+                <div class="project-card">
+                    <div class="project-header">
+                        <div class="project-badge"><i class="fa-brands fa-java"></i> Java Mini Project</div>
+                    </div>
+                    <h3 class="project-title">Guess My Number Game</h3>
+                    <p class="project-description">
+                        An algorithmic number guessing mini-game built with Java using <code>Math.random()</code> and <code>Scanner</code>. Deduce the secret number (0–100) using real-time binary search feedback ("Large" / "Small"), interactive range tracker, and attempts counter.
+                    </p>
+                    <div class="project-tech">
+                        <span>Java</span>
+                        <span>Algorithms</span>
+                        <span>Binary Search</span>
+                        <span>Scanner API</span>
+                        <span>OOP Logic</span>
+                    </div>
+                    <div class="project-footer project-actions">
+                        <button class="project-btn-cta game-btn-cta" id="openGameModal">
+                            <i class="fa-solid fa-gamepad"></i> Play Mini Game
+                        </button>
+                        <button class="project-link" id="openJavaCodeTrigger" style="background: none; border: none; cursor: pointer;">
+                            <i class="fa-brands fa-java"></i> View Code <i class="fa-solid fa-code"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Project 5 -->
+                <div class="project-card">
+                    <div class="project-header">
+                        <div class="project-badge"><i class="fa-solid fa-list-check"></i> Productivity</div>
+                    </div>
+                    <h3 class="project-title">To-Do List App</h3>
+                    <p class="project-description">
+                        An interactive task management app supporting task creation, status toggles, deletion, and local storage data persistence.
+                    </p>
+                    <div class="project-tech">
+                        <span>HTML5</span>
+                        <span>CSS3</span>
+                        <span>JavaScript</span>
+                        <span>LocalStorage</span>
+                    </div>
+                    <div class="project-footer">
+                        <a href="#contact" class="project-link">Learn More <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= CONTACT ================= -->
+    <section id="contact" class="section contact-section">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-tag">Get In Touch</span>
+                <h2 class="section-title">Contact Me</h2>
+                <div class="title-underline"></div>
+            </div>
+
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <h3>Let's talk about collaboration</h3>
+                    <p>Feel free to reach out for projects, internships, or web development opportunities.</p>
+
+                    <div class="contact-methods">
+                        <div class="info-item">
+                            <i class="fa-solid fa-phone"></i>
+                            <div>
+                                <span>Phone</span>
+                                <p><a href="tel:7068072403">+91 7068072403</a></p>
+                            </div>
+                        </div>
+
+                        <div class="info-item">
+                            <i class="fa-solid fa-envelope"></i>
+                            <div>
+                                <span>Email</span>
+                                <p>ankitkushwaha2255@gmail.com</p>
+                            </div>
+                        </div>
+
+                        <div class="info-item">
+                            <i class="fa-solid fa-location-dot"></i>
+                            <div>
+                                <span>Location</span>
+                                <p>India</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <form id="contactForm" class="contact-form">
+                    <div class="form-group">
+                        <label for="name">Your Name</label>
+                        <input type="text" id="name" placeholder="Raj Yadav" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Your Email</label>
+                        <input type="email" id="email" placeholder="Raj@example.com" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Your Message</label>
+                        <textarea id="message" rows="4" placeholder="Write your message here..." required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn primary-btn submit-btn">
+                        <i class="fa-solid fa-paper-plane"></i> Send Message
+                    </button>
+                    <p id="formFeedback" class="form-feedback"></p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= HOUSE PRICE PREDICTION MODAL ================= -->
+    <div id="housePriceModal" class="modal-overlay" aria-hidden="true">
+        <div class="modal-card">
+            <div class="modal-header">
+                <div class="modal-title-wrap">
+                    <span class="project-badge"><i class="fa-solid fa-brain"></i> Machine Learning Simulator</span>
+                    <h3 class="modal-title">🏠 House Price Prediction Calculator</h3>
+                    <p class="modal-subtitle">Live estimation based on trained Scikit-learn Linear Regression model weights.</p>
+                </div>
+                <button class="modal-close" id="closeHouseModal" aria-label="Close calculator modal">&times;</button>
+            </div>
+
+            <div class="modal-body">
+                <!-- Accuracy & Metrics -->
+                <div class="calc-metrics-row">
+                    <div class="calc-metric">
+                        <span>Algorithm</span>
+                        <strong>Linear Regression</strong>
+                    </div>
+                    <div class="calc-metric">
+                        <span>R² Accuracy</span>
+                        <strong class="metric-highlight">0.85</strong>
+                    </div>
+                    <div class="calc-metric">
+                        <span>Currency</span>
+                        <strong>INR (₹)</strong>
+                    </div>
+                </div>
+
+                <!-- Sliders & Inputs -->
+                <div class="calc-controls">
+                    <!-- Area Slider -->
+                    <div class="calc-group">
+                        <div class="calc-label-row">
+                            <label for="calcArea"><i class="fa-solid fa-ruler-combined"></i> Area</label>
+                            <span id="areaVal" class="slider-badge">1,200 sqft</span>
+                        </div>
+                        <input type="range" id="calcArea" min="500" max="5000" step="50" value="1200">
+                        <div class="slider-range-labels">
+                            <span>500 sqft</span>
+                            <span>5,000 sqft</span>
+                        </div>
+                    </div>
+
+                    <div class="calc-grid-controls">
+                        <!-- Bedrooms -->
+                        <div class="calc-group">
+                            <div class="calc-label-row">
+                                <label for="calcBedrooms"><i class="fa-solid fa-bed"></i> Bedrooms</label>
+                                <span id="bedVal" class="slider-badge">3 BHK</span>
+                            </div>
+                            <input type="range" id="calcBedrooms" min="1" max="6" step="1" value="3">
+                        </div>
+
+                        <!-- Bathrooms -->
+                        <div class="calc-group">
+                            <div class="calc-label-row">
+                                <label for="calcBathrooms"><i class="fa-solid fa-bath"></i> Bathrooms</label>
+                                <span id="bathVal" class="slider-badge">2 Baths</span>
+                            </div>
+                            <input type="range" id="calcBathrooms" min="1" max="5" step="1" value="2">
+                        </div>
+
+                        <!-- Parking -->
+                        <div class="calc-group">
+                            <div class="calc-label-row">
+                                <label for="calcParking"><i class="fa-solid fa-square-parking"></i> Parking</label>
+                                <span id="parkVal" class="slider-badge">1 Space</span>
+                            </div>
+                            <input type="range" id="calcParking" min="0" max="3" step="1" value="1">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Result Box -->
+                <div class="calc-result-box">
+                    <span class="calc-result-label"><i class="fa-solid fa-tag"></i> Estimated Property Valuation</span>
+                    <h2 class="calc-result-price" id="calcResultPrice">₹ 9,19,000</h2>
+                    <p class="calc-result-formula">Formula: Base ₹50,000 + (₹120 &times; sqft) + (₹1,50,000 &times; beds) + (₹1,00,000 &times; baths) + (₹75,000 &times; parking)</p>
+                </div>
+            </div>
+
+            <div class="modal-footer">
+                <a href="http://localhost:8501" target="_blank" rel="noopener noreferrer" class="btn primary-btn btn-sm">
+                    <i class="fa-solid fa-rocket"></i> Open Streamlit Dashboard
+                </a>
+                <button class="btn secondary-btn btn-sm" id="closeHouseModalBtn">Close Simulator</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ================= LOAN APPROVAL PREDICTION MODAL ================= -->
+    <div id="loanModal" class="modal-overlay" aria-hidden="true">
+        <div class="modal-card">
+            <div class="modal-header">
+                <div class="modal-title-wrap">
+                    <span class="project-badge"><i class="fa-solid fa-scale-balanced"></i> FinTech Risk Assessment</span>
+                    <h3 class="modal-title">🏦 Loan Approval Prediction Simulator</h3>
+                    <p class="modal-subtitle">Real-time risk scoring based on the trained SVM & Random Forest classification pipeline (81.5% accuracy).</p>
+                </div>
+                <button class="modal-close" id="closeLoanModal" aria-label="Close loan modal">&times;</button>
+            </div>
+
+            <div class="modal-body">
+                <!-- Accuracy & Model Details -->
+                <div class="calc-metrics-row">
+                    <div class="calc-metric">
+                        <span>Top Model</span>
+                        <strong>SVM (RBF Kernel)</strong>
+                    </div>
+                    <div class="calc-metric">
+                        <span>Test Accuracy</span>
+                        <strong class="metric-highlight">81.5%</strong>
+                    </div>
+                    <div class="calc-metric">
+                        <span>Recall Rate</span>
+                        <strong class="metric-highlight">94.4%</strong>
+                    </div>
+                </div>
+
+                <div class="calc-controls">
+                    <div class="calc-grid-controls">
+                        <!-- Applicant Income -->
+                        <div class="calc-group">
+                            <label for="loanIncome"><i class="fa-solid fa-money-bill-wave"></i> Applicant Income (₹)</label>
+                            <input type="number" id="loanIncome" value="50000" min="5000" step="5000" class="modal-input">
+                        </div>
+
+                        <!-- Coapplicant Income -->
+                        <div class="calc-group">
+                            <label for="loanCoIncome"><i class="fa-solid fa-users"></i> Coapplicant Income (₹)</label>
+                            <input type="number" id="loanCoIncome" value="15000" min="0" step="5000" class="modal-input">
+                        </div>
+
+                        <!-- Loan Amount -->
+                        <div class="calc-group">
+                            <label for="loanAmount"><i class="fa-solid fa-hand-holding-dollar"></i> Loan Amount (₹ in k)</label>
+                            <input type="number" id="loanAmount" value="250" min="20" step="10" class="modal-input">
+                        </div>
+                    </div>
+
+                    <div class="calc-grid-controls">
+                        <!-- Credit History -->
+                        <div class="calc-group">
+                            <label for="loanCredit"><i class="fa-solid fa-star"></i> Credit History</label>
+                            <select id="loanCredit" class="modal-select">
+                                <option value="1">Good (Meets Guidelines)</option>
+                                <option value="0">Poor (Late Payments / Default)</option>
+                            </select>
+                        </div>
+
+                        <!-- Education -->
+                        <div class="calc-group">
+                            <label for="loanEducation"><i class="fa-solid fa-user-graduate"></i> Education</label>
+                            <select id="loanEducation" class="modal-select">
+                                <option value="Graduate">Graduate</option>
+                                <option value="Not Graduate">Not Graduate</option>
+                            </select>
+                        </div>
+
+                        <!-- Property Area -->
+                        <div class="calc-group">
+                            <label for="loanProperty"><i class="fa-solid fa-city"></i> Property Area</label>
+                            <select id="loanProperty" class="modal-select">
+                                <option value="Semiurban">Semi-Urban</option>
+                                <option value="Urban">Urban</option>
+                                <option value="Rural">Rural</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Simulation Output -->
+                <div class="loan-result-box" id="loanResultBox">
+                    <div class="loan-status-header">
+                        <span id="loanStatusIcon" class="status-icon approved">✅</span>
+                        <h3 id="loanStatusText">Loan Likely to be APPROVED</h3>
+                    </div>
+                    <div class="loan-progress-wrap">
+                        <div class="loan-progress-bar">
+                            <div class="loan-progress-fill" id="loanProgressFill" style="width: 88%;"></div>
+                        </div>
+                        <div class="loan-prob-row">
+                            <span>Approval Probability: <strong id="loanProbVal">88%</strong></span>
+                            <span>Risk Assessment: <strong id="loanRiskVal">Low Risk</strong></span>
+                        </div>
+                    </div>
+                    <p class="loan-advice" id="loanAdvice">Applicant demonstrates adequate debt-to-income balance and positive credit standing.</p>
+                </div>
+            </div>
+
+            <div class="modal-footer">
+                <a href="http://localhost:8502" target="_blank" rel="noopener noreferrer" class="btn primary-btn btn-sm">
+                    <i class="fa-solid fa-rocket"></i> Open Streamlit Dashboard
+                </a>
+                <button class="btn secondary-btn btn-sm" id="closeLoanModalBtn">Close Simulator</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ================= WEATHER APP LIVE DEMO MODAL ================= -->
+    <div id="weatherModal" class="modal-overlay" aria-hidden="true">
+        <div class="modal-card weather-modal-card">
+            <div class="modal-header">
+                <div class="modal-title-wrap">
+                    <span class="project-badge"><i class="fa-solid fa-cloud-sun"></i> Live API Integration</span>
+                    <h3 class="modal-title">☀️ Real-Time Weather Forecast</h3>
+                    <p class="modal-subtitle">Live meteorological observations and 5-day predictive forecasts powered by Open-Meteo REST APIs.</p>
+                </div>
+                <button class="modal-close" id="closeWeatherModal" aria-label="Close weather modal">&times;</button>
+            </div>
+
+            <div class="modal-body">
+                <!-- Search Bar -->
+                <form id="weatherSearchForm" class="weather-search-box">
+                    <div class="weather-input-wrapper">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                        <input type="text" id="weatherCityInput" placeholder="Enter city name (e.g. Varanasi, London, New York)..." required>
+                    </div>
+                    <button type="submit" class="btn primary-btn btn-sm" id="weatherSearchBtn">
+                        <span id="weatherBtnText">Search</span>
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </button>
+                </form>
+
+                <!-- Quick City Chips -->
+                <div class="weather-chips">
+                    <span>Quick Select:</span>
+                    <button type="button" class="city-chip" data-city="Varanasi">Varanasi</button>
+                    <button type="button" class="city-chip" data-city="New Delhi">New Delhi</button>
+                    <button type="button" class="city-chip" data-city="Mumbai">Mumbai</button>
+                    <button type="button" class="city-chip" data-city="London">London</button>
+                    <button type="button" class="city-chip" data-city="Tokyo">Tokyo</button>
+                </div>
+
+                <!-- Weather Status / Loader -->
+                <div id="weatherLoading" class="weather-status-msg" style="display: none;">
+                    <i class="fa-solid fa-spinner fa-spin"></i> Fetching live satellite data...
+                </div>
+                <div id="weatherError" class="weather-error-msg" style="display: none;"></div>
+
+                <!-- Weather Display Card -->
+                <div id="weatherDisplay" class="weather-display-card">
+                    <div class="weather-card-top">
+                        <div>
+                            <h3 id="weatherLocationName" class="weather-city-name"><i class="fa-solid fa-location-dot"></i> Varanasi, India</h3>
+                            <p id="weatherUpdatedTime" class="weather-time">Live Observation</p>
+                        </div>
+                        <div id="weatherIconLarge" class="weather-icon-large">☀️</div>
+                    </div>
+
+                    <div class="weather-temp-center">
+                        <h2 id="weatherTempNumber" class="weather-temp-number">--°C</h2>
+                        <p id="weatherConditionDesc" class="weather-condition-desc">Loading condition...</p>
+                    </div>
+
+                    <!-- Metrics -->
+                    <div class="weather-metrics-grid">
+                        <div class="weather-metric-item">
+                            <i class="fa-solid fa-wind"></i>
+                            <div>
+                                <span>Wind Speed</span>
+                                <strong id="weatherWindVal">-- km/h</strong>
+                            </div>
+                        </div>
+
+                        <div class="weather-metric-item">
+                            <i class="fa-solid fa-droplet"></i>
+                            <div>
+                                <span>Humidity</span>
+                                <strong id="weatherHumidityVal">--%</strong>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 5-Day Forecast -->
+                    <div class="weather-forecast-container">
+                        <h4 class="forecast-heading"><i class="fa-solid fa-calendar-days"></i> 5-Day Predictive Forecast</h4>
+                        <div id="weatherForecastRow" class="weather-forecast-row">
+                            <!-- Populated dynamically via JS -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="modal-footer">
+                <a href="https://github.com/Ankit727519/Weather-app" target="_blank" rel="noopener noreferrer" class="btn primary-btn btn-sm">
+                    <i class="fa-brands fa-github"></i> View GitHub Repository
+                </a>
+                <button class="btn secondary-btn btn-sm" id="closeWeatherModalBtn">Close Demo</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ================= GUESS MY NUMBER (JAVA MINI PROJECT) MODAL ================= -->
+    <div id="gameModal" class="modal-overlay" aria-hidden="true">
+        <div class="modal-card game-modal-card">
+            <div class="modal-header">
+                <div class="modal-title-wrap">
+                    <span class="project-badge"><i class="fa-brands fa-java"></i> Java Mini Project</span>
+                    <h3 class="modal-title">🎮 Guess My Number Game</h3>
+                    <p class="modal-subtitle">Interactive web game based on Ankit's Java algorithm with <code>Math.random()</code> and <code>Scanner</code>.</p>
+                </div>
+                <button class="modal-close" id="closeGameModal" aria-label="Close game modal">&times;</button>
+            </div>
+
+            <div class="modal-body">
+                <!-- Navigation Tabs: Play vs Java Source -->
+                <div class="game-tabs-nav">
+                    <button type="button" class="game-tab-btn active" id="tabPlayGame">
+                        <i class="fa-solid fa-gamepad"></i> Play Game
+                    </button>
+                    <button type="button" class="game-tab-btn" id="tabJavaCode">
+                        <i class="fa-brands fa-java"></i> View Java Source Code
+                    </button>
+                </div>
+
+                <!-- Tab 1: Interactive Game Screen -->
+                <div id="gamePlayView" class="game-tab-panel active">
+                    <!-- Metric Highlights -->
+                    <div class="calc-metrics-row game-metrics-row">
+                        <div class="calc-metric">
+                            <span>Attempts</span>
+                            <strong id="gameAttemptsCount" class="metric-highlight">0</strong>
+                        </div>
+                        <div class="calc-metric">
+                            <span>Best Record</span>
+                            <strong id="gameBestScore">--</strong>
+                        </div>
+                        <div class="calc-metric">
+                            <span>Valid Range</span>
+                            <strong id="gameRangeLabel">0 – 100</strong>
+                        </div>
+                    </div>
+
+                    <!-- Range Bar Visualizer -->
+                    <div class="range-visualizer-box">
+                        <div class="range-labels-row">
+                            <span>Min: <strong id="rangeMinLabel">0</strong></span>
+                            <span class="range-middle-tag"><i class="fa-solid fa-bullseye"></i> Secret Target Inside</span>
+                            <span>Max: <strong id="rangeMaxLabel">100</strong></span>
+                        </div>
+                        <div class="range-track-bg">
+                            <div class="range-active-span" id="rangeActiveSpan" style="left: 0%; width: 100%;"></div>
+                            <div class="range-pin-marker" id="rangePinMarker" style="display: none;"></div>
+                        </div>
+                    </div>
+
+                    <!-- Feedback Display Card (Displays Java System.out messages) -->
+                    <div class="game-feedback-card" id="gameFeedbackCard">
+                        <div class="feedback-icon-circle" id="feedbackIconWrap">
+                            <span id="feedbackIcon">🎯</span>
+                        </div>
+                        <div class="feedback-content">
+                            <h4 id="feedbackHeadline">Guess My Number!</h4>
+                            <p id="feedbackSub">I have picked a secret number between 0 and 100. Enter your guess below to start!</p>
+                        </div>
+                    </div>
+
+                    <!-- Input Form -->
+                    <form id="guessForm" class="game-input-form">
+                        <div class="game-input-group">
+                            <i class="fa-solid fa-hashtag input-icon"></i>
+                            <input type="number" id="userGuessInput" min="0" max="100" placeholder="Enter number between 0 and 100..." required autocomplete="off">
+                        </div>
+                        <button type="submit" class="btn primary-btn" id="submitGuessBtn">
+                            <i class="fa-solid fa-arrow-right-to-bracket"></i> Guess
+                        </button>
+                    </form>
+
+                    <!-- Quick Guess Shortcuts -->
+                    <div class="game-quick-chips">
+                        <span class="chips-label">Quick Guess:</span>
+                        <button type="button" class="quick-chip" data-val="25">25</button>
+                        <button type="button" class="quick-chip" data-val="50">50</button>
+                        <button type="button" class="quick-chip" data-val="75">75</button>
+                        <button type="button" class="quick-chip chip-midpoint" id="btnMidpoint">
+                            <i class="fa-solid fa-crosshairs"></i> Midpoint (<span id="midpointDisplay">50</span>)
+                        </button>
+                    </div>
+
+                    <!-- Guess History Log -->
+                    <div class="game-history-card">
+                        <div class="history-title-row">
+                            <span><i class="fa-solid fa-clock-rotate-left"></i> Guess Log</span>
+                            <span id="historyTally" class="history-tally">0 Guesses</span>
+                        </div>
+                        <div id="guessHistoryContainer" class="history-chips-container">
+                            <span class="history-placeholder">No guesses yet. Enter a number above to see live feedback!</span>
+                        </div>
+                    </div>
+
+                    <!-- Secondary Controls: Reset & Give Up -->
+                    <div class="game-actions-bar">
+                        <button type="button" class="btn secondary-btn btn-sm" id="btnRestartGame">
+                            <i class="fa-solid fa-rotate-right"></i> Play Again / New Round
+                        </button>
+                        <button type="button" class="btn btn-sm btn-outline-danger" id="btnGiveUp">
+                            <i class="fa-solid fa-flag"></i> Give Up (Reveal My Number)
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Tab 2: Java Source Code & Concept Explanation -->
+                <div id="gameCodeView" class="game-tab-panel" style="display: none;">
+                    <div class="code-viewer-topbar">
+                        <div class="code-filename">
+                            <i class="fa-brands fa-java"></i> miniproject.java
+                        </div>
+                        <button type="button" class="code-copy-action" id="copyJavaCodeBtn">
+                            <i class="fa-regular fa-copy"></i> Copy Java Code
+                        </button>
+                    </div>
+
+                    <div class="code-snippet-box">
+                        <pre><code><span class="tok-kw">import</span> java.util.*;
+
+<span class="tok-kw">public interface</span> <span class="tok-cls">miniproject</span> {
+
+    <span class="tok-kw">public static void</span> <span class="tok-fn">main</span>(String[] args) {
+        Scanner sc = <span class="tok-kw">new</span> Scanner(System.in);
+        <span class="tok-type">int</span> myNumber = (<span class="tok-type">int</span>)(Math.random() * <span class="tok-num">100</span>);
+        <span class="tok-type">int</span> userNumber = <span class="tok-num">0</span>;
+        <span class="tok-kw">do</span> {
+            System.out.println(<span class="tok-str">"Guess my number"</span>);
+            userNumber = sc.nextInt();
+            <span class="tok-kw">if</span> (userNumber == myNumber) {
+                System.out.println(<span class="tok-str">"WOOH .. CORRECT NUMBER...."</span>);
+                <span class="tok-kw">break</span>;
+            }
+            <span class="tok-kw">else if</span> (userNumber &gt; myNumber) {
+                System.out.println(<span class="tok-str">"Your Number is Large"</span>);
+            }
+            <span class="tok-kw">else</span> {
+                System.out.println(<span class="tok-str">"Your Number is Small"</span>);
+            }
+        } <span class="tok-kw">while</span> (userNumber &gt;= <span class="tok-num">0</span>);
+        System.out.println(<span class="tok-str">"My Number was:"</span>);
+        System.out.println(myNumber);
+        sc.close();
+    }
+}</code></pre>
+                    </div>
+
+                    <!-- Code Insights Card -->
+                    <div class="code-details-card">
+                        <h4><i class="fa-solid fa-graduation-cap"></i> Core Concepts Implemented</h4>
+                        <ul>
+                            <li><strong>Math.random() Generation:</strong> Scaled by <code>* 100</code> and typecasted to an integer to produce pseudo-random values between <code>0</code> and <code>99</code>.</li>
+                            <li><strong>Scanner & Interactive Loop:</strong> <code>Scanner.nextInt()</code> reads console inputs inside a <code>do-while</code> structure guaranteeing at least one execution.</li>
+                            <li><strong>Binary Search Search Space Reduction:</strong> Provides directional guidance ("Large" / "Small"). By consistently halving the range, any number from 0 to 100 is guaranteed to be solved within \(\lceil \log_2(100) \rceil = 7\) steps!</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="modal-footer">
+                <button class="btn primary-btn btn-sm" id="btnPlayAgainFooter">
+                    <i class="fa-solid fa-rotate-right"></i> Play Again
+                </button>
+                <button class="btn secondary-btn btn-sm" id="closeGameModalBtn">Close Game</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="footer">
+        <div class="footer-container">
+            <p>&copy; 2026 Ankit Kushwaha. All Rights Reserved.</p>
+            <a href="#home" class="back-to-top" title="Back to top">
+                <i class="fa-solid fa-arrow-up"></i>
+            </a>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
